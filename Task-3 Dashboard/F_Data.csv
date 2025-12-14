@@ -1,0 +1,19 @@
+Date,Store,Category,Product,Units_Sold,Price,Total_Sales,Profit
+2024-01-01,New York,Electronics,Smartphone X,15,899,13485,6743
+2024-01-01,New York,Clothing,Winter Jacket,25,129,3225,1613
+2024-01-01,Los Angeles,Electronics,Laptop Pro,8,1299,10392,5196
+2024-01-01,Los Angeles,Home & Garden,Coffee Maker,12,89,1068,534
+2024-01-02,New York,Electronics,Wireless Earbuds,30,129,3870,1935
+2024-01-02,New York,Beauty,Perfume,18,89,1602,801
+2024-01-02,Chicago,Electronics,Tablet,14,499,6986,3493
+2024-01-02,Chicago,Sports,Fitness Tracker,20,79,1580,790
+2024-01-03,Los Angeles,Home & Garden,Blender,10,69,690,345
+2024-01-03,Houston,Books,Business Guide,25,29,725,363
+2024-01-04,New York,Clothing,Running Shoes,22,119,2618,1309
+2024-01-04,Phoenix,Electronics,Smart Watch,12,329,3948,1974
+2024-01-05,Philadelphia,Toys,LEGO Set,15,89,1335,668
+2024-01-05,San Diego,Automotive,Car Vacuum,8,49,392,196
+2024-01-06,Dallas,Electronics,Smartphone X,10,899,8990,4495
+2024-01-06,Austin,Clothing,Winter Jacket,18,129,2322,1161
+2024-01-07,Seattle,Electronics,Laptop Pro,6,1299,7794,3897
+2024-01-07,New York,Home & Garden,Coffee Maker,8,89,712,356
